@@ -44,12 +44,6 @@ This is a real-time chatting application that allows users to interact and commu
 
 ---
 
-**📸 Screenshots**
-
-![Screenshot 2025-04-23 022418](https://github.com/user-attachments/assets/4da85ce0-615c-4579-a332-01018b5044ee)
-![Screenshot 2025-04-23 022348](https://github.com/user-attachments/assets/d262985c-b55c-4076-a516-877939ad1270)
-![Screenshot 2025-04-23 022430](https://github.com/user-attachments/assets/959a913f-7185-4a8e-8bb5-7bd7ff01932a)
-
 
 
 ## 🛠️ Setup Instructions
